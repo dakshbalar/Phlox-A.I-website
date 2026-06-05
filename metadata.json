@@ -1,0 +1,6 @@
+{
+  "name": "Phlox AI",
+  "description": "Intelligent voice agents that handle calls, follow-ups, renewals, and reminders, available in Hindi & English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
